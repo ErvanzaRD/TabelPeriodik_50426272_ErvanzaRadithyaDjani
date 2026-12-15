@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chemistry by Ervanza Radithya Djani NPM:50426272 Kelas:1IA01</title>
+<meta name="claude:search" content="Web presentasi interaktif tentang Sistem Tabel Periodik: sejarah, teori, tabel periodik yang bisa diklik, animasi konfigurasi elektron, bangun atom, 10 contoh soal, kuis, dan kesimpulan.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=JetBrains+Mono:wght@400;700&family=Lexend:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+<section id="home">
+ <div class="cover">
+  <h1 class="brand">
+   <svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><g stroke="currentColor" stroke-width="34" fill="none" opacity=".9" stroke-linecap="square"><path d="M22 28L560 20"/><path d="M40 52L582 46"/><path d="M14 76L570 74"/><path d="M50 100L548 96"/></g></svg>
+   Chemistry<small>by Ervanza Radithya Djani</small><small style="font:600 .3em/1.5 Lexend,system-ui,sans-serif;margin-top:.5em">NPM: 50426272 &nbsp;·&nbsp; Kelas: 1IA01</small></h1>
+  <ol>
+   <li><a href="#pendahuluan">Sistem Tabel Periodik</a></li>
+   <li><a href="gas.html">Persamaan Gas</a></li>
+  </ol>
+ </div>
+</section>
+
+<section id="gas" hidden>
+ <p><a href="#home">← Beranda</a></p>
+ <h2><span>Persamaan Gas</span></h2>
+ <p>Materi ini belum tersedia. Silakan buka <a href="#pendahuluan">Sistem Tabel Periodik</a>.</p>
+</section>
+
+<div id="pres" hidden>
+<div class="row" style="justify-content:space-between"><a href="#home">← Chemistry by Ervanza Radithya Djani (NPM:50426272) (Kelas:1IA01)</a></div>
+<nav id="nav" aria-label="Bagian presentasi"></nav>
+<div class="bar"><i id="prog"></i></div>
+
+<section id="pendahuluan" class="page">
+ <h2><span>Pendahuluan</span></h2>
+ <h3>Latar belakang</h3>
+ <p>Munculnya sistem periodik unsur berawal dari kebutuhan para ilmuwan untuk mengelompokkan unsur-unsur kimia yang jumlahnya terus bertambah. Tanpa pengelompokan yang teratur, sifat fisik dan kimia setiap unsur sulit dipelajari serta dihafalkan satu per satu. Oleh karena itu, disusunlah sistem klasifikasi berdasarkan kemiripan sifat dan keteraturan nomor atom agar hubungan antarunsur lebih mudah dipahami sekaligus dapat memprediksi unsur baru yang belum ditemukan.</p>
+ <h3>Sejarah singkat</h3>
+ <div class="waktu" id="tahun"></div>
+ <div class="box" id="kisah" aria-live="polite" style="margin-top:10px"></div>
+ <h3>Tujuan pembelajaran</h3>
+ <div class="box"><ol>
+  <li>Menjelaskan perkembangan sistem tabel periodik.</li>
+  <li>Membaca golongan, periode, dan blok s, p, d, f.</li>
+  <li>Menganalisis kecenderungan sifat keperiodikan unsur.</li>
+  <li>Menuliskan konfigurasi elektron dan menentukan letak unsur.</li>
+ </ol></div>
+</section>
+
+<section id="teori" class="page">
+ <h2><span>Teori</span></h2>
+ <h3>1. Pengertian dasar atom</h3>
+ <div class="box lambang">
+  <span class="azx"><span><sup>A</sup><sub>Z</sub></span><b>X</b></span>
+  <ul>
+   <li><b>X</b> = simbol (lambang) unsur</li>
+   <li><b>A</b> = nomor massa = jumlah proton + neutron</li>
+   <li><b>Z</b> = nomor atom = jumlah proton</li>
+   <li>Nomor massa (A) lebih besar daripada nomor atom (Z), kecuali <sup>1</sup>H yang A = Z karena tidak punya neutron.</li>
+  </ul>
+ </div>
+ <div class="scroll"><table class="t">
+  <tr><th>Istilah</th><th>Simbol</th><th>Pengertian</th></tr>
+  <tr><td>Proton</td><td>p⁺</td><td>Partikel bermuatan positif (+1) di inti atom.</td></tr>
+  <tr><td>Neutron</td><td>n⁰</td><td>Partikel netral (tidak bermuatan) di inti atom. Jumlahnya = A − Z.</td></tr>
+  <tr><td>Elektron</td><td>e⁻</td><td>Partikel bermuatan negatif (−1) yang mengelilingi inti. Pada atom netral, e⁻ = p⁺ = Z.</td></tr>
+  <tr><td>Nomor atom</td><td>Z</td><td>Jumlah proton, penentu jenis unsur.</td></tr>
+  <tr><td>Nomor massa</td><td>A</td><td>Jumlah proton dan neutron.</td></tr>
+  <tr><td>Ion</td><td>X⁺ / X⁻</td><td>Kation melepas elektron, anion menerima elektron.</td></tr>
+  <tr><td>Isotop</td><td></td><td>Z sama, A berbeda. Contoh: <sup>12</sup>C dan <sup>14</sup>C.</td></tr>
+  <tr><td>Isobar</td><td></td><td>A sama, Z berbeda. Contoh: <sup>14</sup>C dan <sup>14</sup>N.</td></tr>
+  <tr><td>Isoton</td><td></td><td>Jumlah neutron sama. Contoh: <sup>13</sup>C dan <sup>14</sup>N.</td></tr>
+  <tr><td>Isoelektron</td><td></td><td>Jumlah elektron sama. Contoh: F⁻, Ne, Na⁺, dan Mg²⁺ sama-sama punya 10 elektron.</td></tr>
+  <tr><td>Elektron valensi</td><td></td><td>Elektron terluar yang menentukan sifat kimia. Contoh:<br><span class="cfg">Na: [Ne] 3s¹</span> → 1 elektron valensi<br><span class="cfg">Cl: [Ne] 3s² 3p⁵</span> → 2 + 5 = 7 elektron valensi<br><span class="cfg">Fe: [Ar] 4s² 3d⁶</span> → 2 + 6 = 8 elektron valensi</td></tr>
+ </table></div>
+ <p>Contoh:</p>
+ <div class="row" id="azxBtn"></div>
+ <div class="box lambang" id="azxInfo" aria-live="polite" style="margin-top:10px"></div>
+
+ <h3>2. Struktur tabel periodik</h3>
+ <div class="grid">
+  <div class="box"><h3>Golongan</h3>18 kolom tegak. Unsur utama segolongan punya jumlah elektron valensi yang sama (kecuali He), sehingga sifat kimianya mirip. Contoh: 1 alkali, 2 alkali tanah, 17 halogen, 18 gas mulia.</div>
+  <div class="box"><h3>Periode</h3>7 baris mendatar. Nomor periode sama dengan nomor kulit terluar (n terbesar). Contoh: Na (2·8·1) berada di periode 3.</div>
+  <div class="box"><h3>Blok</h3>Ditentukan oleh subkulit yang terisi terakhir. <span class="key" style="background:var(--s)">s</span> <span class="key" style="background:var(--p)">p</span> <span class="key" style="background:var(--d)">d</span> <span class="key" style="background:var(--f)">f</span></div>
+ </div>
+ <div class="row" id="blokBtn" style="margin:12px 0"></div>
+ <div class="scroll"><div class="pt" id="ptBlok"></div></div>
+ <p id="blokInfo" class="box" aria-live="polite"></p>
+
+ <h3>3. Sifat keperiodikan unsur</h3>
+ <div class="row" id="sifatBtn"></div>
+ <div class="box" id="sifatInfo" style="margin:10px 0" aria-live="polite"></div>
+ <p class="mute">Warna makin pekat berarti nilai makin besar. Klik unsur untuk detail. Data ditampilkan untuk Z = 1–86; kotak kosong berarti data tidak tersedia.</p>
+ <div class="scroll"><div class="pt" id="ptSifat"></div></div>
+
+ <h3>4. Konfigurasi elektron</h3>
+ <div class="grid">
+  <div class="box"><h3>Aufbau</h3>Elektron mengisi tingkat energi terendah dahulu:<p class="cfg">1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s → 5f → 6d → 7p</p></div>
+  <div class="box"><h3>Larangan Pauli</h3>Satu orbital memuat paling banyak 2 elektron dengan spin berlawanan (↑↓). Kapasitas: s = 2, p = 6, d = 10, f = 14.</div>
+  <div class="box"><h3>Kaidah Hund</h3>Orbital setingkat diisi satu per satu dengan spin searah, baru kemudian berpasangan.<p class="cfg" style="margin:8px 0 0">Contoh 2p:<br>N 2p³ <span class="ob"><span>↑</span><span>↑</span><span>↑</span></span><br>O 2p⁴ <span class="ob"><span>↑↓</span><span>↑</span><span>↑</span></span></p></div>
+ </div>
+ <p>Pengecualian penting: Cr = <span class="cfg">[Ar] 4s¹ 3d⁵</span> dan Cu = <span class="cfg">[Ar] 4s¹ 3d¹⁰</span>, karena subkulit d setengah penuh atau penuh lebih stabil.</p>
+
+ <div class="box" style="margin-top:14px">
+  <h3>Catatan: penyingkatan konfigurasi</h3>
+  <p>Bagian konfigurasi yang sama dengan gas mulia sebelumnya ditulis dengan simbol gas mulia dalam kurung siku.</p>
+  <p class="cfg" style="margin-bottom:0">Fe = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶<br>Ar = 1s² 2s² 2p⁶ 3s² 3p⁶<br>Fe = [Ar] 4s² 3d⁶</p>
+ </div>
+
+ <h3>5. Menentukan periode dan golongan dari spdf</h3>
+ <p><b>Periode</b> = angka kulit (n) terbesar. <b>Golongan</b> dilihat dari subkulit terakhir:</p>
+ <div class="scroll"><table class="t">
+  <tr><th>Berakhir di</th><th>Cara menentukan golongan</th><th>Contoh</th></tr>
+  <tr><td><span class="key" style="background:var(--s)">s</span></td><td>Jumlah pangkat s terakhir, golongan A.</td><td class="cfg">Na: [Ne] 3s¹<br>periode 3, IA</td></tr>
+  <tr><td><span class="key" style="background:var(--p)">p</span></td><td>Jumlahkan pangkat s dan p pada kulit terluar, golongan A.</td><td class="cfg">Cl: [Ne] 3s² 3p⁵<br>2+5 = 7, periode 3, VIIA</td></tr>
+  <tr><td><span class="key" style="background:var(--d)">d</span></td><td>Ambil 2 subkulit terakhir (s dan d), jumlahkan pangkatnya, golongan B:<br>3 = IIIB, 4 = IVB, 5 = VB, 6 = VIB, 7 = VIIB,<br>8, 9, 10 = VIIIB, 11 = IB, 12 = IIB</td><td class="cfg">Sc: 4s² 3d¹ → 1+2 = 3, IIIB<br>Cu: 4s¹ 3d¹⁰ → 1+10 = 11, IB<br>Zn: 4s² 3d¹⁰ → 2+10 = 12, IIB</td></tr>
+  <tr><td><span class="key" style="background:var(--f)">f</span></td><td>Golongan IIIB. Akhiran 4f = lantanida (periode 6), 5f = aktinida (periode 7).</td><td class="cfg">U: [Rn] 7s² 5f³ 6d¹<br>periode 7, IIIB</td></tr>
+ </table></div>
+ <p class="mute">Pengecualian: He (1s²) masuk golongan VIIIA.</p>
+ <div class="box">
+  <div class="row"><label for="zCek">Coba sendiri, nomor atom (1–118):</label><input id="zCek" type="number" min="1" max="118" value="26"></div>
+  <div id="hasilCek" aria-live="polite"></div>
+ </div>
+</section>
+
+<section id="simulasi" class="page">
+ <h2><span>Simulasi</span></h2>
+ <h3>Tabel periodik interaktif</h3>
+ <div class="row"><label for="cari">Cari unsur</label><input id="cari" placeholder="nama, simbol, atau nomor" style="background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:.4em .8em;min-width:0"></div>
+ <p class="mute"/p>
+ <div class="row" id="warnaBtn" style="margin-bottom:10px"></div>
+ <div class="scroll"><div class="pt" id="ptSim"></div></div>
+ <div id="legendaSim" class="legenda"></div>
+
+ <h3>Bangun atom (Z = 1–20)</h3>
+ <div class="box">
+ <div class="grid">
+  <div>
+   <div class="stepper"><button data-k="p" data-v="-1" aria-label="Kurangi proton">−</button><span>Proton <b id="np"></b></span><button data-k="p" data-v="1" aria-label="Tambah proton">+</button></div>
+   <div class="stepper"><button data-k="n" data-v="-1" aria-label="Kurangi neutron">−</button><span>Neutron <b id="nn"></b></span><button data-k="n" data-v="1" aria-label="Tambah neutron">+</button></div>
+   <div class="stepper"><button data-k="e" data-v="-1" aria-label="Kurangi elektron">−</button><span>Elektron <b id="ne"></b></span><button data-k="e" data-v="1" aria-label="Tambah elektron">+</button></div>
+   <div id="hasil" aria-live="polite"></div>
+  </div>
+  <div id="atomBuild"></div>
+ </div>
+  <div class="hund">
+   <h3>Kaidah Hund: <span id="hundNama"></span></h3>
+   <p>Tekan tombol untuk memasukkan elektron satu per satu. Orbital yang setingkat diisi sendiri-sendiri dulu (↑), baru berpasangan (↓).</p>
+   <div class="row"><button id="hundTambah" class="main">Masukkan 1 elektron</button><button id="hundKurang">Keluarkan 1</button><button id="hundUlang">Ulangi</button></div>
+   <p class="cfg" id="hundHitung"></p>
+   <div class="orb" id="hundOrb"></div>
+   <p id="hundInfo" aria-live="polite"></p>
+  </div>
+ </div>
+ 
+</section>
+
+<section id="soal" class="page">
+ <h2><span>Contoh soal dan pembahasan</span></h2>
+ <p>Coba jawab dulu, lalu klik "Lihat Pembahasan".</p>
+ <div id="daftarSoal"></div>
+</section>
+
+<section id="kuis" class="page">
+ <h2><span>Kuis</span></h2>
+ <div class="box" id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="kesimpulan" class="page">
+ <h2><span>Kesimpulan</span></h2>
+ <div class="box"><ul>
+  <li>Tabel periodik modern disusun menurut kenaikan nomor atom: 18 golongan, 7 periode, blok s, p, d, f.</li>
+  <li>Dalam satu periode (kiri ke kanan), jari-jari atom cenderung mengecil; energi ionisasi dan elektronegativitas cenderung naik.</li>
+  <li>Dalam satu golongan (atas ke bawah), jari-jari atom membesar; energi ionisasi dan elektronegativitas cenderung turun.</li>
+  <li>Konfigurasi elektron (Aufbau, Pauli, Hund) menentukan letak unsur.</li>
+ </ul></div>
+ <h3>Kaitan dengan Informatika</h3>
+ <div class="grid">
+  <div class="box"><h3>Struktur data</h3>Tabel periodik bisa disimpan sebagai array objek. Nomor atom menjadi indeks, golongan dan periode menjadi koordinat grid 2D.</div>
+  <div class="box"><h3>Algoritma</h3>Aturan Aufbau adalah algoritma greedy: isi subkulit berenergi terendah sampai elektron habis.</div>
+  <div class="box"><h3>Perangkat keras</h3>Chip dibuat dari semikonduktor: Si dan Ge (golongan 14), didoping dengan P atau B.</div>
+  <div class="box"><h3>Kimia komputasi dan AI</h3>Sifat keperiodikan dipakai sebagai fitur model machine learning untuk memprediksi material baru.</div>
+ </div>
+ <h3>Algoritma Aufbau dalam Python</h3>
+<pre>URUTAN = ["1s", "2s", "2p", "3s", "3p", "4s", "3d", "4p", "5s"]
+KAPASITAS = {"s": 2, "p": 6, "d": 10, "f": 14}
+
+def konfigurasi(z):
+    hasil = []
+    for sub in URUTAN:
+        if z == 0:
+            break
+        isi = min(z, KAPASITAS[sub[1]])
+        hasil.append(f"{sub}{isi}")
+        z -= isi
+    return " ".join(hasil)
+
+print(konfigurasi(26))
+#output= 1s2 2s2 2p6 3s2 3p6 4s2 3d6</pre>
+ <h3>Referensi</h3>
+ <ul class="mute">
+  <li><a href="https://ptable.com/?lang=id#Sifat/Seri" target="_blank" rel="noopener">Dynamic Periodic Table (ptable.com)</a></li>
+  <li><a href="https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Kimia-BS-KLS-XI.pdf" target="_blank" rel="noopener">Ramli, M., Saridewi, N., Budhi, T. M., & Suhendar, A. (2022). Kimia untuk SMA/MA Kelas XI. Pusat Perbukuan, Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. ISBN 978-602-427-923-3 (jil. 1).</a></li>
+  <li><a href="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html" target="_blank" rel="noopener">PhET Build an Atom</a></li>
+  <li><a href="https://repositori.kemendikdasmen.go.id/22168/1/X_Kimia_KD-3.3_Final.pdf" target="_blank" rel="noopener">Modul Kimia Kelas X KD 3.3 (Kemendikdasmen)
+ </a></li>
+ </ul>
+</section>
+
+<div class="pager"><button id="prev">← Sebelumnya</button><button id="next" class="main">Berikutnya →</button></div>
+</div>
+</div>
+<dialog id="dlg"></dialog>
+
+<script src="periodik.js"></script>
+</body>
+</html>

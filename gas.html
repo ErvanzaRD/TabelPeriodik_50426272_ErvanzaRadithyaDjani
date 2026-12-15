@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Persamaan Gas | Chemistry by Ervanza Radithya Djani</title>
+<meta name="claude:search" content="Web presentasi interaktif materi Persamaan Gas: hukum Boyle, Charles, Gay-Lussac, Avogadro, gas ideal PV = nRT, kalkulator, simulasi partikel gas, contoh soal, kuis, dan kesimpulan.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=JetBrains+Mono:wght@400;700&family=Lexend:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.sl{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;margin:8px 0}.sl input{width:100%;accent-color:var(--accent)}.sl b{min-width:5.5em;text-align:right}
+.dua{display:flex;gap:12px;justify-content:center}.dua figure{margin:0;flex:1;text-align:center;min-width:0}
+.tabung{display:block;width:100%;max-width:170px;margin:6px auto}.besar .tabung{max-width:260px}
+.sl input:disabled{opacity:.45}.sl input[type=radio]{width:auto;margin-right:4px}
+.gf{width:100%;height:auto}.gf *{vector-effect:non-scaling-stroke}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="row"><a href="index.html">← Chemistry by Ervanza Radithya Djani (NPM:50426272) (Kelas:1IA01)</a></div>
+<nav id="nav" aria-label="Bagian presentasi"></nav>
+<div class="bar"><i id="prog"></i></div>
+
+<section id="pendahuluan" class="page">
+ <h2><span>Persamaan Gas</span></h2>
+ <h3>Latar belakang</h3>
+ <p>Gas mengisi seluruh ruang yang ditempatinya, mudah ditekan, dan sifatnya dipengaruhi tekanan, volume, suhu, dan jumlah zat. Hubungan itu dapat kita lihat sehari-hari:</p>
+ <div class="grid">
+  <div class="box"><h3>Ban kendaraan</h3>Setelah perjalanan jauh ban menjadi panas dan tekanannya naik, karena volume ban hampir tetap.</div>
+  <div class="box"><h3>Balon udara</h3>Udara di dalam balon dipanaskan lalu memuai. Massa jenisnya turun sehingga balon naik.</div>
+  <div class="box"><h3>Tabung LPG</h3>Gas ditekan sampai berwujud cair di dalam tabung. Saat katup dibuka, tekanan turun dan gas keluar.</div>
+  <div class="box"><h3>Panci presto</h3>Uap di ruang tertutup menaikkan tekanan, sehingga air mendidih di atas 100 °C dan masakan cepat empuk.</div>
+ </div>
+ <h3>Sejarah singkat</h3>
+ <div class="waktu" id="tahun"></div>
+ <div class="box" id="kisah" aria-live="polite" style="margin-top:10px"></div>
+ <h3>Tujuan pembelajaran</h3>
+ <div class="box"><ol>
+  <li>Menjelaskan hubungan P, V, T, dan n pada hukum Boyle, Charles, Gay-Lussac, dan Avogadro.</li>
+  <li>Menggunakan persamaan gas ideal PV = nRT.</li>
+  <li>Menghitung volume gas pada STP/RTP, massa molar, dan massa jenis gas.</li>
+ </ol></div>
+</section>
+
+<section id="teori" class="page" hidden>
+ <h2><span>Teori</span></h2>
+ <h3>1. Besaran, satuan, dan konversi</h3>
+ <div class="scroll"><table class="t">
+  <tr><th>Besaran</th><th>Satuan</th><th>Konversi</th></tr>
+  <tr><td>Tekanan (P)</td><td>atm, Pa, mmHg</td><td class="cfg">1 atm = 760 mmHg = 101.325 Pa = 101,325 kPa</td></tr>
+  <tr><td>Volume (V)</td><td>L, mL, m³</td><td class="cfg">1 L = 1000 mL = 10⁻³ m³</td></tr>
+  <tr><td>Suhu (T)</td><td>K, °C</td><td class="cfg">T(K) = t(°C) + 273. Rumus gas wajib memakai kelvin.</td></tr>
+  <tr><td>Jumlah zat (n)</td><td>mol</td><td class="cfg">n = massa / Mr = N / 6,02×10²³</td></tr>
+ </table></div>
+
+ <h3>2. Hukum gas sederhana</h3>
+ <div class="grid">
+  <div class="box"><h3>Hukum Boyle</h3>Pada suhu dan jumlah mol tetap, tekanan gas berbanding terbalik dengan volumenya.<p class="cfg">P₁V₁ = P₂V₂</p></div>
+  <div class="box"><h3>Hukum Charles</h3>Pada tekanan dan jumlah mol tetap, volume gas sebanding dengan suhu mutlaknya.<p class="cfg">V₁/T₁ = V₂/T₂</p></div>
+  <div class="box"><h3>Hukum Gay-Lussac</h3>Pada volume dan jumlah mol tetap, tekanan gas sebanding dengan suhu mutlaknya.<p class="cfg">P₁/T₁ = P₂/T₂</p></div>
+  <div class="box"><h3>Hukum Avogadro</h3>Pada tekanan dan suhu tetap, volume gas sebanding dengan jumlah molnya.<p class="cfg">V₁/n₁ = V₂/n₂</p></div>
+ </div>
+ <div class="box" style="margin-top:14px"><h3>Hukum gas gabungan</h3>Jika P, V, dan T berubah bersamaan (n tetap), hukum Boyle, Charles, dan Gay-Lussac digabung:<p class="cfg">P₁V₁/T₁ = P₂V₂/T₂</p></div>
+
+ <h3>3. Persamaan gas ideal</h3>
+ <div class="box lambang"><span class="azx" style="font-size:2rem">PV = nRT</span>
+  <ul><li><b>P</b> tekanan, <b>V</b> volume, <b>n</b> mol, <b>T</b> suhu (K)</li><li><b>R</b> = 0,082 L·atm/mol·K (P dalam atm, V dalam L)</li><li><b>R</b> = 8,314 J/mol·K (P dalam Pa, V dalam m³)</li><li>Gas ideal: partikel dianggap titik tanpa gaya tarik antarpartikel.</li></ul></div>
+ <p>Persamaan ini menghubungkan tekanan, volume, jumlah mol, dan suhu gas dalam satu keadaan. Grafik dan gambar interaktifnya ada di bagian <a href="#simulasi">Simulasi</a>.</p>
+ <div class="grid" style="margin-top:14px">
+  <div class="box"><h3>STP</h3>0 °C (273 K), 1 atm.<p class="cfg">V<sub>m</sub> = 22,4 L/mol</p></div>
+  <div class="box"><h3>RTP</h3>25 °C (298 K), 1 atm.<p class="cfg">V<sub>m</sub> = 24,5 L/mol</p></div>
+  <div class="box"><h3>Mr dan massa jenis</h3><p class="cfg">Mr = mRT / PV<br>ρ = P·Mr / RT</p></div>
+ </div>
+
+ <h3>4. Gas ideal dan gas nyata</h3>
+ <div class="grid">
+  <div class="box"><h3>Gas ideal</h3>Volume partikel diabaikan dan tidak ada gaya tarik antarpartikel. Persamaan PV = nRT berlaku pada semua kondisi.</div>
+  <div class="box"><h3>Gas nyata</h3>Partikel punya volume dan saling tarik. Menyimpang dari ideal pada tekanan tinggi dan suhu rendah.</div>
+ </div>
+ <h3>5. Persamaan van der Waals</h3>
+ <p>Persamaan ini memperbaiki persamaan gas ideal agar lebih sesuai untuk gas nyata, dengan memperhitungkan volume partikel dan gaya tarik antarpartikel.</p>
+ <div class="box lambang"><span class="azx" style="font-size:1.4rem">(P + an²/V²)(V − nb) = nRT</span></div>
+ <p>Jika yang dicari tekanan, bentuknya menjadi:</p>
+ <p class="cfg">P = nRT / (V − nb) − an² / V²</p>
+ <div class="grid">
+  <div class="box"><h3>Koreksi volume (nb)</h3>Partikel gas memakan tempat, sehingga ruang geraknya bukan V melainkan V − nb. Makin besar ukuran molekul, makin besar <b>b</b> (satuan L/mol).</div>
+  <div class="box"><h3>Koreksi tekanan (an²/V²)</h3>Partikel yang akan menumbuk dinding ditarik oleh partikel lain, sehingga tumbukannya melemah. Makin kuat gaya tarik, makin besar <b>a</b> (satuan L²·atm/mol²).</div>
+ </div>
+ <h3>Nilai konstanta beberapa gas</h3>
+ <div class="scroll"><table class="t">
+  <tr><th>Gas</th><th>a (L²·atm/mol²)</th><th>b (L/mol)</th></tr>
+  <tr><td>He</td><td class="cfg">0,034</td><td class="cfg">0,0237</td></tr>
+  <tr><td>H₂</td><td class="cfg">0,244</td><td class="cfg">0,0266</td></tr>
+  <tr><td>N₂</td><td class="cfg">1,39</td><td class="cfg">0,0391</td></tr>
+  <tr><td>O₂</td><td class="cfg">1,36</td><td class="cfg">0,0318</td></tr>
+  <tr><td>CO₂</td><td class="cfg">3,59</td><td class="cfg">0,0427</td></tr>
+  <tr><td>NH₃</td><td class="cfg">4,17</td><td class="cfg">0,0371</td></tr>
+ </table></div>
+ <div class="box" style="margin-top:14px"><h3>Contoh perhitungan</h3>
+  <p>Hitung tekanan 1 mol CO₂ dalam wadah 1 L pada 300 K.</p>
+  <p><b>Gas ideal</b><br><span class="cfg">P = nRT / V = (1 × 0,082 × 300) / 1 = 24,6 atm</span></p>
+  <p><b>Van der Waals</b><br><span class="cfg">P = 24,6 / (1 − 0,0427) − (3,59 × 1²) / 1²<br>P = 25,7 − 3,59 = 22,1 atm</span></p>
+  <p style="margin-bottom:0">Tekanan gas nyata sekitar 2,5 atm lebih rendah daripada perkiraan gas ideal. Pada kondisi ini, pengaruh gaya tarik antarmolekul CO₂ lebih besar daripada pengaruh volume molekulnya.</p>
+ </div>
+ </section>
+
+<section id="simulasi" class="page" hidden>
+ <h2><span>Simulasi</span></h2>
+ <h3>1. Grafik hukum gas sederhana</h3>
+ <p>Pilih hukum, lalu geser nilai untuk melihat grafiknya.</p>
+ <div class="row" id="hukumBtn"></div>
+ <div class="grid" style="margin-top:10px">
+  <div class="box" id="hukumInfo" aria-live="polite"></div>
+  <div class="box" id="hukumGraf"></div>
+ </div>
+
+ <h3>2. Gambar hukum gas gabungan</h3>
+ <p>Keadaan 1 tetap. Geser tekanan dan suhu keadaan 2, lalu amati volumenya.</p>
+ <div class="grid">
+  <div class="box">
+   <p class="cfg">P₁V₁/T₁ = P₂V₂/T₂</p>
+   <div class="sl"><label for="gP">P₂</label><input id="gP" type="range" min="0.5" max="2" step="0.1" value="0.7"><b id="vgP"></b></div>
+   <div class="sl"><label for="gT">T₂</label><input id="gT" type="range" min="200" max="600" step="10" value="420"><b id="vgT"></b></div>
+   <p class="cfg" id="hitGab" aria-live="polite"></p>
+   <p id="amatiGab" aria-live="polite"></p>
+  </div>
+  <div class="box"><div class="dua">
+   <figure><b>Keadaan 1</b><div id="w1"></div><figcaption class="cfg">P₁ = 1 atm<br>V₁ = 12 L<br>T₁ = 300 K</figcaption></figure>
+   <figure><b>Keadaan 2</b><div id="w2"></div><figcaption class="cfg" id="ket2"></figcaption></figure>
+  </div></div>
+ </div>
+
+ <h3>3. Gambar gas ideal</h3>
+ <p>Pilih besaran yang dicari (bulatan di kiri), lalu geser tiga lainnya.</p>
+ <div class="grid">
+  <div class="box">
+   <p class="cfg">PV = nRT, R = 0,082</p>
+   <div id="ideal"></div>
+   <p class="cfg" id="hitIdeal" aria-live="polite"></p>
+   <p id="amati" aria-live="polite"><b>Hasil pengamatan:</b> geser salah satu pengatur.</p>
+  </div>
+  <div class="box"><div id="w3" class="besar"></div><p class="mute">Tinggi piston menggambarkan volume (tidak berskala). Jumlah partikel mengikuti mol, dan kecepatannya mengikuti suhu.</p></div>
+ </div>
+</section>
+
+<section id="soal" class="page" hidden>
+ <h2><span>Contoh soal dan pembahasan</span></h2>
+ <p>Coba jawab dulu, lalu klik "Lihat Pembahasan". Gunakan R = 0,082 L·atm/mol·K.</p>
+ <div id="daftarSoal"></div>
+</section>
+
+<section id="kuis" class="page" hidden>
+ <h2><span>Kuis</span></h2>
+ <div class="box" id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="kesimpulan" class="page" hidden>
+ <h2><span>Kesimpulan</span></h2>
+ <div class="scroll"><table class="t">
+  <tr><th>Hukum</th><th>Yang tetap</th><th>Rumus</th><th>Hubungan</th></tr>
+  <tr><td>Boyle</td><td>T, n</td><td class="cfg">P₁V₁ = P₂V₂</td><td>P dan V berbanding terbalik</td></tr>
+  <tr><td>Charles</td><td>P, n</td><td class="cfg">V₁/T₁ = V₂/T₂</td><td>V sebanding T</td></tr>
+  <tr><td>Gay-Lussac</td><td>V, n</td><td class="cfg">P₁/T₁ = P₂/T₂</td><td>P sebanding T</td></tr>
+  <tr><td>Avogadro</td><td>P, T</td><td class="cfg">V₁/n₁ = V₂/n₂</td><td>V sebanding n</td></tr>
+  <tr><td>Gabungan</td><td>n</td><td class="cfg">P₁V₁/T₁ = P₂V₂/T₂</td><td>P, V, T berubah bersama</td></tr>
+  <tr><td>Gas ideal</td><td>-</td><td class="cfg">PV = nRT</td><td>R = 0,082 L·atm/mol·K</td></tr>
+ </table></div>
+ <div class="box" style="margin-top:14px"><ul>
+  <li>Boyle: P dan V berbanding terbalik (T, n tetap). Charles: V sebanding T. Gay-Lussac: P sebanding T. Avogadro: V sebanding n.</li>
+  <li>Semuanya terangkum dalam PV = nRT, dengan T dalam kelvin.</li>
+  <li>Pada STP, 1 mol gas ideal bervolume 22,4 L; pada RTP 24,5 L.</li>
+    <li>Gas nyata menyimpang dari perilaku ideal pada tekanan tinggi dan suhu rendah.</li>
+ </ul></div>
+ <h3>Kaitan dengan Informatika</h3>
+ <div class="grid">
+  <div class="box"><h3>Simulasi partikel</h3>Simulasi di atas memakai satu objek per partikel (posisi dan arah) yang diperbarui di setiap frame animasi.</div>
+  <div class="box"><h3>Fungsi matematika</h3>Hukum gas adalah fungsi: masukkan n, T, V, keluarkan P. Pola yang sama dipakai di program sains.</div>
+  <div class="box"><h3>Sensor dan IoT</h3>Sensor tekanan dan suhu (misalnya BME280) membaca P dan T, lalu program menurunkan besaran lain seperti ketinggian.</div>
+  <div class="box"><h3>Visualisasi data</h3>Grafik P terhadap V memperlihatkan kurva hiperbola Boyle dan membantu mengenali pola data.</div>
+ </div>
+ <h3>Persamaan gas ideal dalam Python</h3>
+<pre>R = 0.082  # L·atm/(mol·K)
+
+def tekanan(n, t_celsius, v):
+    return n * R * (t_celsius + 273) / v 
+
+print(round(tekanan(1, 27, 24.6), 2))
+#output=1.0 atm  </pre>
+ <h3>Referensi</h3>
+ <ul class="mute">
+  <li><a href="https://phet.colorado.edu/en/simulations/gas-properties" target="_blank" rel="noopener">PhET, Gas Properties</a></li>
+  <li><a href="https://core.ac.uk/download/198234424.pdf" target="_blank" rel="noopener">Modul Kimia Fisika I, Modul 1: Sifat-sifat Gas, Dr. Omay Sumarna, M.Si. (Universitas Terbuka)</a></li>
+  <li><a href="https://repository.unmul.ac.id/jspui/bitstream/123456789/16100/1/Buku%20Gas%20dan%20Termodinamika_15.5x23%20cm.pdf" target="_blank" rel="noopener">Buku Gas dan Termodinamika (repository Universitas Mulawarman)</a></li>
+  <li><a href="https://www.ruangguru.com/blog/persamaan-gas-ideal" target="_blank" rel="noopener">Ruangguru, Persamaan Gas Ideal.</a></li>
+ </ul>
+</section>
+
+<div class="pager"><button id="prev">← Beranda</button><button id="next" class="main">Berikutnya →</button></div>
+</div>
+<script src="gas.js"></script>
+</body>
+</html>
